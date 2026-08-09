@@ -24,7 +24,7 @@ jobs:
             :crown: *An automated PR*
             This pull request has been created automatically by the workflow.
             Please review the changes and merge if acceptable.
-          pr_assignee: "Hamza033623"                       # Your GitHub username
+          pr_assignee: "sfa129"                       # Your GitHub username
           pr_label: "auto-pr"                               # Comma-separated list (no spaces)
           pr_allow_empty: true                              # Creates pull request even if there are no changes
           github_token: ${{ secrets.TOKEN }}
@@ -41,8 +41,8 @@ jobs:
           server_address: smtp.gmail.com
           server_port: 587
           secure: false
-          username: hamzashaikhali20@gmail.com
-          password: newtkhohsoiozfmq
+          username: sfahmed129@gmail.com
+          password: ${{ secrets.PASS }}
           subject: "Approval required for Pull Request #${{ steps.create_pr.outputs.pull-request-number }}"
           body: |
             A new Pull Request has been created.
