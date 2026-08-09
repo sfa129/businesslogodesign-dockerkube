@@ -20,7 +20,7 @@ jobs:
 
     - name: Deploy Application
       run: |
-        ssh -o StrictHostKeyChecking=no ubuntu@ec2-54-166-55-25.compute-1.amazonaws.com << 'EOF'
+        ssh -o StrictHostKeyChecking=no ubuntu@ec2-34-192-0-205.compute-1.amazonaws.com << 'EOF'
           sudo su -
           set -e
 
